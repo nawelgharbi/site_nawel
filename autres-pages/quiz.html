@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nawel Gharbi - Quiz</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Nawel Gharbi</h1>
+    <nav>
+      <a href="../index.html">Accueil</a>
+      <a href="parcours.html">Parcours</a>
+      <a href="competences.html">Compétences</a>
+      <a href="stages.html">Stages</a>
+      <a href="matieres.html">Matières</a>
+      <a href="passions.html">Passions</a>
+      <a href="quiz.html" class="actif">Quiz</a>
+      <a href="contact.html">Contact</a>
+      <a href="temoignage.html">Témoignage IIT</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Quiz : HTML, CSS et JavaScript</h2>
+
+    <form id="quiz">
+
+      <section class="question">
+        <p>1. Que signifie HTML ?</p>
+        <label><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+        <label><input type="radio" name="q1" value="b"> High Tech Modern Language</label>
+        <label><input type="radio" name="q1" value="c"> Home Tool Markup Language</label>
+      </section>
+
+      <section class="question">
+        <p>2. Quelle balise crée un lien ?</p>
+        <label><input type="radio" name="q2" value="a"> &lt;link&gt;</label>
+        <label><input type="radio" name="q2" value="b"> &lt;a&gt;</label>
+        <label><input type="radio" name="q2" value="c"> &lt;href&gt;</label>
+      </section>
+
+      <section class="question">
+        <p>3. Quelle balise est sémantique ?</p>
+        <label><input type="radio" name="q3" value="a"> &lt;div&gt;</label>
+        <label><input type="radio" name="q3" value="b"> &lt;span&gt;</label>
+        <label><input type="radio" name="q3" value="c"> &lt;header&gt;</label>
+      </section>
+
+      <section class="question">
+        <p>4. Que signifie CSS ?</p>
+        <label><input type="radio" name="q4" value="a"> Cascading Style Sheets</label>
+        <label><input type="radio" name="q4" value="b"> Creative Style System</label>
+        <label><input type="radio" name="q4" value="c"> Computer Style Sheets</label>
+      </section>
+
+      <section class="question">
+        <p>5. Quelle propriété CSS change la couleur du texte ?</p>
+        <label><input type="radio" name="q5" value="a"> font-color</label>
+        <label><input type="radio" name="q5" value="b"> text-color</label>
+        <label><input type="radio" name="q5" value="c"> color</label>
+      </section>
+
+      <section class="question">
+        <p>6. Quel symbole désigne une classe en CSS ?</p>
+        <label><input type="radio" name="q6" value="a"> . (point)</label>
+        <label><input type="radio" name="q6" value="b"> # (dièse)</label>
+        <label><input type="radio" name="q6" value="c"> * (étoile)</label>
+      </section>
+
+      <section class="question">
+        <p>7. Quelle balise permet d'écrire du JavaScript dans une page HTML ?</p>
+        <label><input type="radio" name="q7" value="a"> &lt;script&gt;</label>
+        <label><input type="radio" name="q7" value="b"> &lt;js&gt;</label>
+        <label><input type="radio" name="q7" value="c"> &lt;javascript&gt;</label>
+      </section>
+
+      <section class="question">
+        <p>8. Quel mot-clé déclare une variable en JavaScript ?</p>
+        <label><input type="radio" name="q8" value="a"> var ou let</label>
+        <label><input type="radio" name="q8" value="b"> int</label>
+        <label><input type="radio" name="q8" value="c"> string</label>
+      </section>
+
+      <section class="question">
+        <p>9. Quelle balise HTML crée un tableau ?</p>
+        <label><input type="radio" name="q9" value="a"> &lt;list&gt;</label>
+        <label><input type="radio" name="q9" value="b"> &lt;grid&gt;</label>
+        <label><input type="radio" name="q9" value="c"> &lt;table&gt;</label>
+      </section>
+
+      <section class="question">
+        <p>10. Quelle balise HTML affiche une image ?</p>
+        <label><input type="radio" name="q10" value="a"> &lt;img&gt;</label>
+        <label><input type="radio" name="q10" value="b"> &lt;picture-src&gt;</label>
+        <label><input type="radio" name="q10" value="c"> &lt;image-link&gt;</label>
+      </section>
+
+      <button type="button" id="valider">Valider mes réponses</button>
+    </form>
+
+    <section id="resultat"></section>
+  </main>
+
+  
+
+  <script src="../js/quiz.js"></script>
+</body>
+</html>

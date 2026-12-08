@@ -1,0 +1,296 @@
+/* =====================================================
+   STYLE DU SITE - Nawel Gharbi
+   ===================================================== */
+
+/* ----- 1) Les couleurs -----
+   Palette actuelle : ROSE BÉBÉ
+   Pour passer au BLEU CIEL : remplace les 4 lignes par celles du commentaire en dessous */
+:root {
+  --principale: #c2185b;  /* rose foncé : titres, bouton du menu */
+  --accent: #f06292;      /* rose : détails et boutons */
+  --clair: #ffd9e6;       /* rose bébé : bloc d'accueil, bas de page */
+  --fond: #fff7fa;        /* fond des pages */
+  --texte: #333333;
+  --blanc: #ffffff;
+}
+
+/* Palette BLEU CIEL :
+   --principale: #0369a1;  --accent: #38a3e8;  --clair: #d4ecff;  --fond: #f5faff;  */
+
+/* ----- 2) Base ----- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--fond);
+  color: var(--texte);
+  line-height: 1.7;
+}
+
+h2 {
+  text-align: center;
+  color: var(--principale);
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+h3 {
+  color: var(--principale);
+  margin-bottom: 8px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ----- 3) En-tête et menu (reste fixe en haut) ----- */
+header {
+  position: sticky;   /* l'en-tête reste en haut quand on descend */
+  top: 0;
+  z-index: 10;
+  background: var(--blanc);
+  text-align: center;
+  padding: 15px 15px 8px;
+  border-bottom: 4px solid var(--accent);
+}
+
+header h1 {
+  color: var(--principale);
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+}
+
+nav a {
+  display: inline-block;
+  color: var(--texte);
+  text-decoration: none;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+nav a:hover,
+nav a.actif {
+  background: var(--principale);
+  color: var(--blanc);
+}
+
+/* ----- 4) Contenu ----- */
+main {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+footer {
+  background: var(--clair);
+  color: var(--principale);
+  text-align: center;
+  padding: 20px;
+}
+
+/* ----- 5) Cartes (boîtes blanches) ----- */
+.carte {
+  background: var(--blanc);
+  border-radius: 12px;
+  border-top: 5px solid var(--accent);
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.date {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--blanc);
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 2px 12px;
+  border-radius: 20px;
+  margin-bottom: 8px;
+}
+
+/* images dans les cartes : petites */
+.carte img {
+  display: block;
+  width: 200px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* ----- 6) Page d'accueil ----- */
+.accueil {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  background: var(--clair);
+  border-radius: 20px;
+  padding: 40px;
+}
+
+.contenu {
+  flex: 1;
+}
+
+.accueil h2 {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.accueil p {
+  margin-bottom: 20px;
+}
+
+/* la photo ronde : change les deux "100px" pour la taille */
+.accueil img {
+  width: 150px;
+  height: 150px;
+  border-radius: 10px;
+  border: 3px solid var(--blanc);
+  object-fit: cover;
+}
+
+.reseaux a {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--blanc);
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 20px;
+  border-radius: 25px;
+  margin: 0 8px 8px 0;
+}
+
+.reseaux a:hover {
+  background: var(--principale);
+}
+
+/* les 3 petites cartes sous l'accueil */
+.grille {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.grille .carte {
+  flex: 1;
+  min-width: 220px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.grille a {
+  color: var(--principale);
+  font-weight: bold;
+}
+
+/* ----- 7) Étiquettes de compétences ----- */
+.etiquettes span {
+  display: inline-block;
+  background: var(--clair);
+  color: var(--principale);
+  padding: 2px 14px;
+  border-radius: 20px;
+  margin: 0 6px 8px 0;
+}
+
+/* ----- 8) Quiz ----- */
+.question {
+  background: var(--blanc);
+  border-left: 5px solid var(--accent);
+  border-radius: 12px;
+  padding: 18px 22px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.question p {
+  font-weight: bold;
+}
+
+.question label {
+  display: block;
+  padding: 3px 0;
+}
+
+#resultat {
+  margin-top: 25px;
+}
+
+.note {
+  background: var(--accent);
+  color: var(--blanc);
+  text-align: center;
+  font-size: 1.6rem;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.juste {
+  color: green;
+}
+
+.faux {
+  color: red;
+}
+
+/* ----- 9) Formulaire de contact ----- */
+form.contact label {
+  display: block;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+form.contact input,
+form.contact textarea {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+/* ----- 10) Boutons ----- */
+button {
+  background: var(--accent);
+  color: var(--blanc);
+  font-weight: bold;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: var(--principale);
+}
+
+/* ----- 11) Téléphone ----- */
+@media (max-width: 700px) {
+  .accueil {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 30px 20px;
+  }
+
+  .accueil h2 {
+    text-align: center;
+  }
+
+  /* menu plus petit pour prendre moins de place en haut */
+  nav a {
+    padding: 3px 8px;
+    font-size: 0.85rem;
+  }
+}

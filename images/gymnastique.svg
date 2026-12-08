@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00cec9"/>
+      <stop offset="1" stop-color="#6c5ce7"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#fond)"/>
+  <!-- Tapis -->
+  <rect x="40" y="180" width="320" height="16" rx="8" fill="#fd79a8"/>
+  <!-- Gymnaste en équilibre -->
+  <circle cx="200" cy="55" r="14" fill="#ffffff"/>
+  <line x1="200" y1="70" x2="200" y2="125" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="200" y1="85" x2="150" y2="60" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="200" y1="85" x2="250" y2="60" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="200" y1="125" x2="170" y2="178" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="200" y1="125" x2="235" y2="150" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <!-- Ruban -->
+  <path d="M150 60 Q110 30 90 70 Q70 110 40 80" fill="none" stroke="#ffeaa7" stroke-width="4" stroke-linecap="round"/>
+</svg>
